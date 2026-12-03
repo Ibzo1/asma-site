@@ -1,0 +1,30 @@
+name: Post scheduled reels
+on:
+  schedule:
+    # 3 December 2026: three Trial reels at 22:30, 22:40, 22:50 UTC, and a second look in case a run was dropped
+    - cron: "30,40,50 22 3 12 *"
+    - cron: "10,30 23 3 12 *"
+    # 4 December 2026: the control at 22:30 UTC, and a second look
+    - cron: "30,50 22 4 12 *"
+    - cron: "15 23 4 12 *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "A stamp from ig/schedule.json to try without publishing (leave empty to post whatever is due)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: ig-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git config user.name "asma-poster" && git config user.email "asma-poster@users.noreply.github.com"
+      - run: python3 ig/post.py
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DRY: ${{ github.event.inputs.dry }}
+          POSTER: github
