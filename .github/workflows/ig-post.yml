@@ -3,7 +3,7 @@ on:
   schedule:
     # Every ten minutes. The run posts only what ig/schedule.json says is due, and does nothing otherwise.
     # (One-off dates did not fire on 3 December 2026; a plain repeating timer is what GitHub handles best.)
-    - cron: "*/10 * * * *"
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
     inputs:
       dry:
