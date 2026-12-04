@@ -67,6 +67,7 @@ def main():
     for e in sched:
         due = datetime.datetime.fromisoformat(e["when_utc"]); d = ROOT / "ig" / e["stamp"]
         if not (due <= now < due + datetime.timedelta(hours=3)): continue
+        if e.get("dry"): continue   # a rehearsal entry for the timer; never posted
         git("pull", "--ff-only", check=False)
         if (d / "posted.json").exists() or (d / "claim.json").exists():
             print(f"{e['stamp']}: already posted or being posted; left alone"); continue

@@ -1,9 +1,7 @@
 name: Post scheduled reels
 on:
-  schedule:
-    # Every ten minutes. The run posts only what ig/schedule.json says is due, and does nothing otherwise.
-    # (One-off dates did not fire on 3 December 2026; a plain repeating timer is what GitHub handles best.)
-    - cron: "7,17,27,37,47,57 * * * *"
+  # Started from outside, by the timer on Cloudflare (tools/ig-timer in the app repository). GitHub's own
+  # timer never fired for this repository (3 and 4 December 2026), so there is no schedule here.
   workflow_dispatch:
     inputs:
       dry:
