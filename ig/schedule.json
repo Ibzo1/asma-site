@@ -23,5 +23,20 @@
   "stamp": "reels/69-is-it-backbiting-if-its-true",
   "when_utc": "2026-12-05T23:20",
   "trial": false
+ },
+ {
+  "stamp": "reels/trial-backbiting-original",
+  "when_utc": "2026-12-06T22:30",
+  "trial": true
+ },
+ {
+  "stamp": "reels/trial-backbiting-said",
+  "when_utc": "2026-12-06T22:40",
+  "trial": true
+ },
+ {
+  "stamp": "reels/trial-backbiting-asked",
+  "when_utc": "2026-12-06T22:50",
+  "trial": true
  }
 ]
