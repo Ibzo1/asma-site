@@ -38,5 +38,15 @@
   "stamp": "reels/trial-backbiting-asked",
   "when_utc": "2026-12-06T22:50",
   "trial": true
+ },
+ {
+  "stamp": "reels/70-rajab-in-3-days",
+  "when_utc": "2026-12-07T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-rajab-thursday",
+  "when_utc": "2026-12-07T22:40",
+  "trial": true
  }
 ]
