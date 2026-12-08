@@ -48,5 +48,15 @@
   "stamp": "reels/trial-rajab-thursday",
   "when_utc": "2026-12-07T22:40",
   "trial": true
+ },
+ {
+  "stamp": "reels/71-rajab-begins-tonight",
+  "when_utc": "2026-12-09T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-rajab-wipe",
+  "when_utc": "2026-12-09T22:40",
+  "trial": true
  }
 ]
