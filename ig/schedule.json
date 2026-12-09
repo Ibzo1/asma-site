@@ -63,5 +63,10 @@
   "stamp": "reels/63-a-thousand-good-deeds",
   "when_utc": "2026-12-09T01:09",
   "trial": false
+ },
+ {
+  "stamp": "reels/trial-thousand-can",
+  "when_utc": "2026-12-09T01:19",
+  "trial": true
  }
 ]
