@@ -58,5 +58,10 @@
   "stamp": "reels/trial-rajab-wipe",
   "when_utc": "2026-12-09T22:40",
   "trial": true
+ },
+ {
+  "stamp": "reels/63-a-thousand-good-deeds",
+  "when_utc": "2026-12-09T01:09",
+  "trial": false
  }
 ]
