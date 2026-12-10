@@ -78,5 +78,15 @@
   "stamp": "reels/trial-sayyid-said",
   "when_utc": "2026-12-10T22:40",
   "trial": true
+ },
+ {
+  "stamp": "reels/73-the-hour-on-friday",
+  "when_utc": "2026-12-11T05:00",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-hour-miss",
+  "when_utc": "2026-12-11T05:10",
+  "trial": true
  }
 ]
