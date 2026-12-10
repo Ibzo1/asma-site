@@ -88,5 +88,15 @@
   "stamp": "reels/trial-hour-miss",
   "when_utc": "2026-12-11T05:10",
   "trial": true
+ },
+ {
+  "stamp": "reels/74-seventy-thousand",
+  "when_utc": "2026-12-12T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-seventy-who",
+  "when_utc": "2026-12-12T22:40",
+  "trial": true
  }
 ]
