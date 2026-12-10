@@ -68,5 +68,15 @@
   "stamp": "reels/trial-thousand-can",
   "when_utc": "2026-12-09T01:19",
   "trial": true
+ },
+ {
+  "stamp": "reels/72-rajab-has-begun",
+  "when_utc": "2026-12-10T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-sayyid-said",
+  "when_utc": "2026-12-10T22:40",
+  "trial": true
  }
 ]
