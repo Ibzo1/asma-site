@@ -98,5 +98,15 @@
   "stamp": "reels/trial-seventy-who",
   "when_utc": "2026-12-12T22:40",
   "trial": true
+ },
+ {
+  "stamp": "reels/75-before-you-sleep",
+  "when_utc": "2026-12-14T01:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-sleep-last-words",
+  "when_utc": "2026-12-14T01:40",
+  "trial": true
  }
 ]
