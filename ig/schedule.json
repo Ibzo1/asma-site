@@ -108,5 +108,35 @@
   "stamp": "reels/trial-sleep-last-words",
   "when_utc": "2026-12-14T01:40",
   "trial": true
+ },
+ {
+  "stamp": "reels/76-ask-three-times",
+  "when_utc": "2026-12-14T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-ask-paradise-speaks",
+  "when_utc": "2026-12-14T22:40",
+  "trial": true
+ },
+ {
+  "stamp": "reels/77-nothing-will-harm",
+  "when_utc": "2026-12-15T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-harm-one-line",
+  "when_utc": "2026-12-15T22:40",
+  "trial": true
+ },
+ {
+  "stamp": "reels/78-dua-of-yunus",
+  "when_utc": "2026-12-16T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-yunus-way-out",
+  "when_utc": "2026-12-16T22:40",
+  "trial": true
  }
 ]
