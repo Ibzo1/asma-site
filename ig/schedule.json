@@ -158,5 +158,25 @@
   "stamp": "reels/80-your-mother-three-times",
   "when_utc": "2026-12-18T22:30",
   "trial": false
+ },
+ {
+  "stamp": "reels/trial-seed-becomes",
+  "when_utc": "2026-12-19T11:00",
+  "trial": true
+ },
+ {
+  "stamp": "reels/81-the-same-coin",
+  "when_utc": "2026-12-19T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-stones-years",
+  "when_utc": "2026-12-20T11:00",
+  "trial": true
+ },
+ {
+  "stamp": "reels/82-put-it-down",
+  "when_utc": "2026-12-20T22:30",
+  "trial": false
  }
 ]
