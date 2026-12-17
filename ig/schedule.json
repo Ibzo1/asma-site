@@ -148,5 +148,15 @@
   "stamp": "reels/79-three-follow-you",
   "when_utc": "2026-12-17T22:30",
   "trial": false
+ },
+ {
+  "stamp": "reels/trial-mother-alive",
+  "when_utc": "2026-12-18T11:00",
+  "trial": true
+ },
+ {
+  "stamp": "reels/80-your-mother-three-times",
+  "when_utc": "2026-12-18T22:30",
+  "trial": false
  }
 ]
