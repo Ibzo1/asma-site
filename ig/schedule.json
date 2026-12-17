@@ -138,5 +138,15 @@
   "stamp": "reels/trial-yunus-way-out",
   "when_utc": "2026-12-16T22:40",
   "trial": true
+ },
+ {
+  "stamp": "reels/trial-follow-alone",
+  "when_utc": "2026-12-17T10:54",
+  "trial": true
+ },
+ {
+  "stamp": "reels/79-three-follow-you",
+  "when_utc": "2026-12-17T22:30",
+  "trial": false
  }
 ]
