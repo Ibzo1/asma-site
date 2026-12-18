@@ -50,16 +50,6 @@
   "trial": true
  },
  {
-  "stamp": "reels/71-rajab-begins-tonight",
-  "when_utc": "2026-12-09T22:30",
-  "trial": false
- },
- {
-  "stamp": "reels/trial-rajab-wipe",
-  "when_utc": "2026-12-09T22:40",
-  "trial": true
- },
- {
   "stamp": "reels/63-a-thousand-good-deeds",
   "when_utc": "2026-12-09T01:09",
   "trial": false
@@ -67,6 +57,16 @@
  {
   "stamp": "reels/trial-thousand-can",
   "when_utc": "2026-12-09T01:19",
+  "trial": true
+ },
+ {
+  "stamp": "reels/71-rajab-begins-tonight",
+  "when_utc": "2026-12-09T22:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/trial-rajab-wipe",
+  "when_utc": "2026-12-09T22:40",
   "trial": true
  },
  {
@@ -156,8 +156,8 @@
  },
  {
   "stamp": "reels/80-your-mother-three-times",
-  "when_utc": "2026-12-18T22:30",
-  "trial": false
+  "when_utc": "2026-12-18T16:30",
+  "trial": true
  },
  {
   "stamp": "reels/trial-seed-becomes",
@@ -166,8 +166,8 @@
  },
  {
   "stamp": "reels/81-the-same-coin",
-  "when_utc": "2026-12-19T22:30",
-  "trial": false
+  "when_utc": "2026-12-19T16:30",
+  "trial": true
  },
  {
   "stamp": "reels/trial-stones-years",
