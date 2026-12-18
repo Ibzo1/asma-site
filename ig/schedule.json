@@ -175,9 +175,19 @@
   "trial": true
  },
  {
+  "stamp": "reels/trial-letoff-owes-you",
+  "when_utc": "2026-12-19T13:30",
+  "trial": true
+ },
+ {
   "stamp": "reels/81-the-same-coin",
   "when_utc": "2026-12-19T16:30",
   "trial": true
+ },
+ {
+  "stamp": "reels/84-not-one-good-deed",
+  "when_utc": "2026-12-19T22:30",
+  "trial": false
  },
  {
   "stamp": "reels/trial-stones-years",
