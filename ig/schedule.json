@@ -170,6 +170,11 @@
   "trial": false
  },
  {
+  "stamp": "reels/83-one-mile-b",
+  "when_utc": "2026-12-18T23:38",
+  "trial": false
+ },
+ {
   "stamp": "reels/trial-seed-becomes",
   "when_utc": "2026-12-19T11:00",
   "trial": true
