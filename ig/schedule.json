@@ -155,9 +155,19 @@
   "trial": true
  },
  {
+  "stamp": "reels/trial-mile-same-sun",
+  "when_utc": "2026-12-18T13:30",
+  "trial": true
+ },
+ {
   "stamp": "reels/80-your-mother-three-times",
   "when_utc": "2026-12-18T16:30",
   "trial": true
+ },
+ {
+  "stamp": "reels/83-one-mile",
+  "when_utc": "2026-12-18T22:30",
+  "trial": false
  },
  {
   "stamp": "reels/trial-seed-becomes",
