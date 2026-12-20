@@ -225,13 +225,23 @@
   "trial": true
  },
  {
-  "stamp": "reels/trial-visit-one-visit",
+  "stamp": "reels/85b-seen",
   "when_utc": "2026-12-23T11:00",
   "trial": true
  },
  {
-  "stamp": "reels/trial-dates-last-one",
+  "stamp": "reels/86b-worst-maths",
   "when_utc": "2026-12-23T13:30",
+  "trial": true
+ },
+ {
+  "stamp": "reels/trial-visit-one-visit",
+  "when_utc": "2026-12-24T11:00",
+  "trial": true
+ },
+ {
+  "stamp": "reels/trial-dates-last-one",
+  "when_utc": "2026-12-24T13:30",
   "trial": true
  }
 ]
