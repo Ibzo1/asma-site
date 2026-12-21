@@ -235,13 +235,18 @@
   "trial": true
  },
  {
-  "stamp": "reels/trial-visit-one-visit",
+  "stamp": "reels/85b-seen-voice-british-fast",
   "when_utc": "2026-12-24T23:00",
   "trial": true
  },
  {
   "stamp": "reels/trial-dates-last-one",
   "when_utc": "2026-12-25T01:00",
+  "trial": true
+ },
+ {
+  "stamp": "reels/trial-visit-one-visit",
+  "when_utc": "2026-12-25T23:00",
   "trial": true
  }
 ]
