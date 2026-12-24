@@ -248,5 +248,10 @@
   "stamp": "reels/trial-visit-one-visit",
   "when_utc": "2026-12-25T23:00",
   "trial": true
+ },
+ {
+  "stamp": "reels/87-the-boy-the-king",
+  "when_utc": "2026-12-26T01:00",
+  "trial": true
  }
 ]
