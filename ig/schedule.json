@@ -260,13 +260,18 @@
   "trial": false
  },
  {
-  "stamp": "reels/40-his-own-hands-ar-raqib",
+  "stamp": "reels/89-the-man-who-faces-the-dajjal",
   "when_utc": "2026-12-29T01:00",
   "trial": false
  },
  {
-  "stamp": "reels/51-first-minutes-in-the-grave-1-al-hayy",
+  "stamp": "reels/40-his-own-hands-ar-raqib",
   "when_utc": "2026-12-31T01:00",
+  "trial": false
+ },
+ {
+  "stamp": "reels/51-first-minutes-in-the-grave-1-al-hayy",
+  "when_utc": "2027-01-02T01:00",
   "trial": false
  }
 ]
