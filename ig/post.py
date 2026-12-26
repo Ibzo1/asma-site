@@ -37,7 +37,7 @@ def live(url, size):
         time.sleep(15)
     return False
 
-def send(stamp, trial, dry):
+def send(stamp, trial, dry, ai=False):
     d = ROOT / "ig" / stamp
     caption = (d / "caption.txt").read_text().strip()
     for name in ("reel.mp4", "cover.jpg"):
@@ -45,6 +45,7 @@ def send(stamp, trial, dry):
     me = call("GET", "me", fields="user_id,username")
     p = dict(media_type="REELS", video_url=f"{SITE}/ig/{stamp}/reel.mp4", cover_url=f"{SITE}/ig/{stamp}/cover.jpg", caption=caption)
     if trial: p["trial_params"] = {"graduation_strategy": "MANUAL"}
+    if ai: p["is_ai_generated"] = True   # Instagram's AI label; it can only be set here, when the post is made
     c = call("POST", f"{me['user_id']}/media", **p)["id"]
     for _ in range(40):
         s = call("GET", c, fields="status_code,status")
@@ -53,7 +54,7 @@ def send(stamp, trial, dry):
         time.sleep(15)
     else: raise RuntimeError("still processing after ten minutes")
     if dry:
-        print(f"dry run for @{me['username']}: {stamp} {'(trial) ' if trial else ''}was taken and processed; not published"); return None
+        print(f"dry run for @{me['username']}: {stamp} {'(trial) ' if trial else ''}was taken and processed; not published; AI label {'on' if ai else 'off'}"); return None
     m = call("POST", f"{me['user_id']}/media_publish", creation_id=c)["id"]
     try: link = call("GET", m, fields="permalink").get("permalink")
     except RuntimeError: link = None
@@ -62,7 +63,7 @@ def send(stamp, trial, dry):
 def main():
     sched = json.loads((ROOT / "ig" / "schedule.json").read_text())
     if os.environ.get("DRY"):
-        e = next(x for x in sched if x["stamp"] == os.environ["DRY"]); send(e["stamp"], e.get("trial"), True); return
+        e = next(x for x in sched if x["stamp"] == os.environ["DRY"]); send(e["stamp"], e.get("trial"), True, e.get("ai")); return
     now = datetime.datetime.utcnow(); failed = False
     for e in sched:
         due = datetime.datetime.fromisoformat(e["when_utc"]); d = ROOT / "ig" / e["stamp"]
@@ -76,7 +77,7 @@ def main():
         if git("push", check=False).returncode != 0:
             git("reset", "--hard", "HEAD~1"); print(f"{e['stamp']}: someone else claimed it first; left alone"); continue
         try:
-            done = send(e["stamp"], e.get("trial"), False)
+            done = send(e["stamp"], e.get("trial"), False, e.get("ai"))
             (d / "posted.json").write_text(json.dumps(done, indent=1) + "\n"); print(f"{e['stamp']}: posted {done.get('permalink') or done['media_id']}")
             git("add", str(d / "posted.json")); git("commit", "-m", f"Posted {e['stamp']} ({WHO})")
         except Exception as ex:
