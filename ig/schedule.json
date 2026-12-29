@@ -271,19 +271,9 @@
   "trial": false,
   "ai": true
  },
- {
-  "stamp": "reels/37-you-are-my-servant-at-tawwab",
-  "when_utc": "2027-01-01T01:00",
-  "trial": false
- },
- {
-  "stamp": "reels/91-the-stone-al-karim",
-  "when_utc": "2027-01-02T01:00",
-  "trial": false
- },
  {"stamp": "reels/95-night-flight", "when_utc": "2026-12-31T01:00", "trial": false},
  {"stamp": "reels/97-the-ring", "when_utc": "2027-01-05T01:00", "trial": false, "ai": true},
- {"stamp": "reels/96-the-thief", "when_utc": "2027-01-06T01:00", "trial": false, "ai": true},
- {"stamp": "reels/98-the-ink", "when_utc": "2027-01-07T01:00", "trial": false, "ai": true},
+ {"stamp": "reels/96-the-thief", "when_utc": "2027-01-02T01:00", "trial": false, "ai": true},
+ {"stamp": "reels/98-the-ink", "when_utc": "2027-01-01T01:00", "trial": false, "ai": true},
  {"stamp": "reels/100-the-360", "when_utc": "2026-12-30T01:00", "trial": false, "ai": true}
 ]
