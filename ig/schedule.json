@@ -273,24 +273,24 @@
  },
  {
   "stamp": "reels/95-night-flight",
-  "when_utc": "2026-12-31T01:00",
+  "when_utc": "2026-12-30T23:30",
   "trial": false
  },
  {
   "stamp": "reels/97-the-ring",
-  "when_utc": "2027-01-07T01:00",
+  "when_utc": "2027-01-06T23:30",
   "trial": false,
   "ai": true
  },
  {
   "stamp": "reels/96-the-thief",
-  "when_utc": "2027-01-02T01:00",
+  "when_utc": "2027-01-01T23:30",
   "trial": false,
   "ai": true
  },
  {
   "stamp": "reels/98-the-ink",
-  "when_utc": "2027-01-01T01:00",
+  "when_utc": "2026-12-31T23:30",
   "trial": false,
   "ai": true
  },
@@ -302,7 +302,7 @@
  },
  {
   "stamp": "reels/105-scared-to-ask",
-  "when_utc": "2027-01-05T01:00",
+  "when_utc": "2027-01-04T23:30",
   "trial": false,
   "ai": true
  }
