@@ -315,5 +315,11 @@
   "stamp": "reels/106-a-palm-for-every-saying",
   "when_utc": "2027-01-07T23:30",
   "trial": false
+ },
+ {
+  "stamp": "reels/94-the-island-al-mumin",
+  "when_utc": "2026-12-31T23:00",
+  "trial": true,
+  "ai": true
  }
 ]
