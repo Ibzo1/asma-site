@@ -305,5 +305,15 @@
   "when_utc": "2027-01-04T23:30",
   "trial": false,
   "ai": true
+ },
+ {
+  "stamp": "reels/102-the-hand-mill",
+  "when_utc": "2027-01-02T23:30",
+  "trial": false
+ },
+ {
+  "stamp": "reels/106-a-palm-for-every-saying",
+  "when_utc": "2027-01-07T23:30",
+  "trial": false
  }
 ]
