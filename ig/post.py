@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Posts the reels listed in ig/schedule.json to Instagram when they fall due. Run by .github/workflows/ig-post.yml.
 
-A reel is due from its time (UTC) until three hours after. Before posting, the run claims the reel by committing
+A reel is due from its time (UTC) until three hours after; a run that starts up to 45 minutes early waits for it. Before posting, the run claims the reel by committing
 ig/<stamp>/claim.json and pushing; if someone else got there first the push fails and this run leaves it alone. After
 posting it commits ig/<stamp>/posted.json. So the Mac and this workflow can both be set for the same reel and it still
 goes out once. The key is the repository secret IG_ACCESS_TOKEN; nothing secret is in this file or the schedule.
@@ -14,6 +14,7 @@ import datetime, json, os, pathlib, subprocess, sys, time, urllib.error, urllib.
 API = "https://graph.instagram.com"; SITE = "https://ibzo1.github.io/asma-site"
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", ""); WHO = os.environ.get("POSTER", "github")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+EARLY = datetime.timedelta(minutes=45)   # GitHub once took 38 minutes to start a run (30 Dec 2026), so a run may start early and wait here
 
 def call(method, path, **params):
     url = f"{API}/{path.lstrip('/')}"; data = None
@@ -65,11 +66,15 @@ def main():
     if os.environ.get("DRY"):
         e = next(x for x in sched if x["stamp"] == os.environ["DRY"]); send(e["stamp"], e.get("trial"), True, e.get("ai")); return
     now = datetime.datetime.utcnow(); failed = False
-    for e in sched:
+    for e in sorted(sched, key=lambda x: x["when_utc"]):
         due = datetime.datetime.fromisoformat(e["when_utc"]); d = ROOT / "ig" / e["stamp"]
-        if not (due <= now < due + datetime.timedelta(hours=3)): continue
+        if not (due - EARLY <= now < due + datetime.timedelta(hours=3)): continue
         if e.get("dry"): continue   # a rehearsal entry for the timer; never posted
+        if (d / "posted.json").exists() or (d / "claim.json").exists(): continue
+        wait = (due - datetime.datetime.utcnow()).total_seconds()
+        if wait > 0: print(f"{e['stamp']}: waiting {wait / 60:.0f} min for its time", flush=True); time.sleep(wait)
         git("pull", "--ff-only", check=False)
+        if e not in json.loads((ROOT / "ig" / "schedule.json").read_text()): print(f"{e['stamp']}: the schedule changed; left alone"); continue
         if (d / "posted.json").exists() or (d / "claim.json").exists():
             print(f"{e['stamp']}: already posted or being posted; left alone"); continue
         (d / "claim.json").write_text(json.dumps({"by": WHO, "at_utc": now.isoformat(timespec="seconds")}) + "\n")
