@@ -321,5 +321,11 @@
   "when_utc": "2026-12-31T23:00",
   "trial": true,
   "ai": true
+ },
+ {
+  "stamp": "reels/99-one-date",
+  "when_utc": "2027-01-03T23:30",
+  "trial": false,
+  "ai": true
  }
 ]
